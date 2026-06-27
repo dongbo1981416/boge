@@ -1,0 +1,101 @@
+{
+  "proxies": [
+    {
+      "location": "香港-Hong Kong1",
+      "flag": "🇭🇰",
+      "server": "155.117.82.71",
+      "domain": "155.117.82.71",
+      "port": "12432",
+      "secret": "eed9d72f920c30b6bc231a477d64f759eb6f7261636c652e636f6d",
+      "ping": "115ms",
+      "speed": "Fast",
+      "status": "online",
+      "link": ""
+    },
+    {
+      "location": "香港-Hong Kong2",
+      "flag": "🇭🇰",
+      "server": "155.117.82.71",
+      "domain": "155.117.82.71",
+      "port": "22124",
+      "secret": "eed9d72f920c30b6bc231a477d64f759eb6f7261636c652e636f6d",
+      "ping": "115ms",
+      "speed": "Fast",
+      "status": "online",
+      "link": ""
+    },
+    {
+      "location": "香港-Hong Kong3",
+      "flag": "🇭🇰",
+      "server": "155.117.82.71",
+      "domain": "155.117.82.71",
+      "port": "32332",
+      "secret": "eed9d72f920c30b6bc231a477d64f759eb6f7261636c652e636f6d",
+      "ping": "115ms",
+      "speed": "Fast",
+      "status": "online",
+      "link": ""
+    },
+    {
+      "location": "日本-Japan",
+      "flag": "🇯🇵",
+      "server": "153.123.10.100",
+      "domain": "153.123.10.100",
+      "port": "443",
+      "secret": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+      "ping": "80ms",
+      "speed": "Fast",
+      "status": "online",
+      "link": ""
+    },
+    {
+      "location": "美国-USA",
+      "flag": "🇺🇸",
+      "server": "104.248.45.100",
+      "domain": "104.248.45.100",
+      "port": "443",
+      "secret": "q1w2e3r4t5y6u7i8o9p0a1s2d3f4g5h6",
+      "ping": "200ms",
+      "speed": "Medium",
+      "status": "online",
+      "link": ""
+    },
+    {
+      "location": "新加坡-Singapore",
+      "flag": "🇸🇬",
+      "server": "128.199.10.20",
+      "domain": "128.199.10.20",
+      "port": "443",
+      "secret": "z1x2c3v4b5n6m7a8s9d0f1g2h3j4k5l6",
+      "ping": "150ms",
+      "speed": "Fast",
+      "status": "online",
+      "link": ""
+    },
+    {
+      "location": "韩国-Korea",
+      "flag": "🇰🇷",
+      "server": "123.45.67.89",
+      "domain": "123.45.67.89",
+      "port": "443",
+      "secret": "m1n2b3v4c5x6z7l8k9j0h1g2f3d4s5a6",
+      "ping": "100ms",
+      "speed": "Fast",
+      "status": "online",
+      "link": ""
+    },
+    {
+      "location": "德国-Germany",
+      "flag": "🇩🇪",
+      "server": "46.101.50.75",
+      "domain": "46.101.50.75",
+      "port": "443",
+      "secret": "p1o2i3u4y5t6r7e8w9q0a1s2d3f4g5h6",
+      "ping": "250ms",
+      "speed": "Medium",
+      "status": "online",
+      "link": ""
+    }
+  ],
+  "updated_at": "2026-06-28T06:37:00Z"
+}
